@@ -22,7 +22,6 @@ Utilizatorul poate introduce două numere și poate alege operația dorită.
 
 ## Taskuri
 
-- [ ] Task 1: Realizarea funcției de adunare.
-- [ ] Task 2: Realizarea funcției de scădere.
-- [ ] Task 3: Realizarea funcțiilor de înmulțire și împărțire.
-:::
+- [x] Task 1: Realizarea functiei de adunare.
+- [x] Task 2: Realizarea functiei de scadere.
+- [x] Task 3: Realizarea functiilor de inmultire si impartire.
